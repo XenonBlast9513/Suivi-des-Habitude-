@@ -61,4 +61,26 @@ L’APK est généré dans `build/app/outputs/flutter-apk/app-release.apk`.
 
 ## Captures d’écran
 
-Des captures réelles depuis un téléphone ou un émulateur restent à ajouter avant la remise finale.
+Captures fournies depuis l’application Android. Certains écrans de gestion ont évolué depuis ces captures.
+
+| Accueil, thème clair | Accueil, thème sombre |
+| --- | --- |
+| <a href="docs/captures/accueil-clair.jpg"><img src="docs/captures/accueil-clair.jpg" alt="Accueil en thème clair" width="220"></a> | <a href="docs/captures/accueil-sombre.jpg"><img src="docs/captures/accueil-sombre.jpg" alt="Accueil en thème sombre" width="220"></a> |
+
+| Menu des options | Liste des habitudes |
+| --- | --- |
+| <a href="docs/captures/menu-options.jpg"><img src="docs/captures/menu-options.jpg" alt="Menu des options" width="220"></a> | <a href="docs/captures/habitudes.jpg"><img src="docs/captures/habitudes.jpg" alt="Liste des habitudes" width="220"></a> |
+
+| Formulaire de création | Modification d’une habitude |
+| --- | --- |
+| <a href="docs/captures/ajout-habitude.jpg"><img src="docs/captures/ajout-habitude.jpg" alt="Formulaire de création" width="220"></a> | <a href="docs/captures/modification.jpg"><img src="docs/captures/modification.jpg" alt="Modification d’une habitude" width="220"></a> |
+
+| Calendrier | Progrès |
+| --- | --- |
+| <a href="docs/captures/calendrier.jpg"><img src="docs/captures/calendrier.jpg" alt="Calendrier" width="220"></a> | <a href="docs/captures/progres.jpg"><img src="docs/captures/progres.jpg" alt="Statistiques de progrès" width="220"></a> |
+
+### Tests Flutter
+
+La capture suivante montre une exécution de `flutter test`.
+
+<a href="docs/captures/tests.jpg"><img src="docs/captures/tests.jpg" alt="Résultat des tests Flutter" width="560"></a>
