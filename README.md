@@ -4,7 +4,7 @@ Application Android réalisée avec Flutter pour le TP de Programmation Mobile L
 
 ## Membres du groupe
 
-- LUWANSANGU GRACE — cheffe du groupe
+- LUWANSANGU GRACE — chef du groupe
 - KWAMBO SYLVIA
 - NKIAMBIYAVANGA URSULA
 

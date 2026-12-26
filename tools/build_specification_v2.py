@@ -34,7 +34,7 @@ def build():
     p=d.add_paragraph(style='Title'); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.add_run('Suivi d’habitudes')
     p=d.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.add_run('Application mobile Flutter  |  Sujet 13  |  Version fondée sur le projet actuel')
     d.add_paragraph('')
-    for who,role in [('LUWANSANGU GRACE','Cheffe du groupe'),('KWAMBO SYLVIA','Membre'),('NKIAMBIYAVANGA URSULA','Membre')]:
+    for who,role in [('LUWANSANGU GRACE','Chef du groupe'),('KWAMBO SYLVIA','Membre'),('NKIAMBIYAVANGA URSULA','Membre')]:
         p=d.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.add_run(who).bold=True; p.add_run('  —  '+role)
     p=d.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_before=Pt(18); p.add_run('Date de référence du TP : 22 décembre 2026')
     d.add_page_break()

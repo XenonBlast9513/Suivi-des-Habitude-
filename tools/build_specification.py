@@ -29,7 +29,7 @@ def make():
     p=d.add_paragraph(style='Title'); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.add_run('Suivi d’habitudes')
     p=d.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.add_run('Application mobile Flutter  |  Sujet 13  |  Version 1.0')
     d.add_paragraph('')
-    for name, role in [('LUWANSANGU GRACE','Cheffe du groupe'),('KWAMBO SYLVIA','Membre'),('NKIAMBIYAVANGA URSULA','Membre')]:
+    for name, role in [('LUWANSANGU GRACE','Chef du groupe'),('KWAMBO SYLVIA','Membre'),('NKIAMBIYAVANGA URSULA','Membre')]:
         p=d.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.add_run(name).bold=True; p.add_run('  —  '+role)
     d.add_page_break()
     d.add_heading('1. Présentation du projet',1)

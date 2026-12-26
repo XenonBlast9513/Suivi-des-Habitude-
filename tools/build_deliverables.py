@@ -46,7 +46,7 @@ def make_report():
     p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER
     r=p.add_run('Application mobile Flutter organisée selon MVVM'); r.font.size=Pt(14); r.font.color.rgb=RGBColor.from_string(MUTED)
     doc.add_paragraph('')
-    for name, role in [('LUWANSANGU GRACE', 'Cheffe du groupe'), ('KWAMBO SYLVIA', 'Membre'), ('NKIAMBIYAVANGA URSULA', 'Membre')]:
+    for name, role in [('LUWANSANGU GRACE', 'Chef du groupe'), ('KWAMBO SYLVIA', 'Membre'), ('NKIAMBIYAVANGA URSULA', 'Membre')]:
         p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER
         p.add_run(name).bold=True; p.add_run('  —  '+role)
     p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_before=Pt(25)
