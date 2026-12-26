@@ -24,7 +24,7 @@ class StatisticsPage extends StatelessWidget {
                       child: Column(children: [
                         Text('$percent%',
                             style: Theme.of(context).textTheme.displaySmall),
-                        const Text('Objectif hebdomadaire atteint'),
+                        const Text('Objectif hebdomadaire réalisé'),
                         const SizedBox(height: 12),
                         LinearProgressIndicator(value: percent / 100),
                         Text(

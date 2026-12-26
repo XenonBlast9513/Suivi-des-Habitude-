@@ -298,7 +298,7 @@ class _HabitsPageState extends State<HabitsPage> {
                   await widget.viewModel.markRestToday(habit);
                 case 'snooze':
                   try {
-                    await ReminderService.snooze(habit.id.hashCode, habit.name);
+                    await ReminderService.snooze(habit.id, habit.name);
                     if (context.mounted) {
                       ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
                           content: Text('Rappel reporté de 15 minutes.')));

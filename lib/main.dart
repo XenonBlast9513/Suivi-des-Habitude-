@@ -10,9 +10,14 @@ import 'viewmodels/profile_view_model.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final preferences = await SharedPreferences.getInstance();
-  await ReminderService.initialize();
   final viewModel = HabitsViewModel(preferences);
-  await viewModel.rescheduleReminders();
+  try {
+    await ReminderService.initialize();
+    await viewModel.rescheduleReminders();
+  } catch (_) {
+    viewModel.reminderError =
+        'Les rappels sont indisponibles. Vérifie les autorisations de notification.';
+  }
   runApp(HabitTrackerApp(
     viewModel: viewModel,
     themeViewModel: ThemeViewModel(preferences),

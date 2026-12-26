@@ -133,12 +133,34 @@ class _HomePageState extends State<HomePage> {
                 ]),
       ]),
       body: ListenableBuilder(
-        listenable: widget.profileViewModel,
-        builder: (context, _) => IndexedStack(index: _tab, children: [
-          _todayPage(context),
-          HabitsPage(viewModel: widget.viewModel),
-          HistoryPage(viewModel: widget.viewModel),
-          StatisticsPage(viewModel: widget.viewModel),
+        listenable: widget.viewModel,
+        builder: (context, _) => Column(children: [
+          if (widget.viewModel.storageError != null)
+            MaterialBanner(
+              content: Text(widget.viewModel.storageError!),
+              actions: [
+                TextButton(onPressed: _restore, child: const Text('Restaurer')),
+              ],
+            ),
+          if (widget.viewModel.reminderError != null)
+            MaterialBanner(
+              content: Text(widget.viewModel.reminderError!),
+              actions: [
+                TextButton(
+                  onPressed: () => widget.viewModel.rescheduleReminders(),
+                  child: const Text('Réessayer'),
+                ),
+              ],
+            ),
+          Expanded(
+              child: ListenableBuilder(
+                  listenable: widget.profileViewModel,
+                  builder: (context, _) => IndexedStack(index: _tab, children: [
+                        _todayPage(context),
+                        HabitsPage(viewModel: widget.viewModel),
+                        HistoryPage(viewModel: widget.viewModel),
+                        StatisticsPage(viewModel: widget.viewModel),
+                      ]))),
         ]),
       ),
       bottomNavigationBar: NavigationBar(

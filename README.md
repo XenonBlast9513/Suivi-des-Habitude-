@@ -14,9 +14,9 @@ Application Android réalisée avec Flutter pour le TP de Programmation Mobile L
 - Création et modification des habitudes avec catégorie, emoji, jours choisis et heure de rappel
 - Suivi quotidien, pause/reprise et jour de repos
 - Historique dans un calendrier, séries et statistiques hebdomadaires
-- Notifications locales quotidiennes
+- Notifications locales aux jours sélectionnés, avec signalement des échecs de programmation
 - Thème clair et sombre
-- Export et restauration des habitudes au format JSON
+- Export JSON et restauration après validation des données
 
 Les rappels sont des notifications Android et peuvent être retardés par le système ou les réglages d’économie de batterie. Ils ne remplacent pas une alarme exacte.
 
@@ -53,6 +53,9 @@ flutter build apk --release
 
 L’APK est généré dans `build/app/outputs/flutter-apk/app-release.apk`.
 
+La version 1.0.1 comprend 15 tests réussis lors de la dernière vérification.
+Les séries suivent les jours planifiés et ignorent les jours de repos.
+
 ## Documents du projet
 
 - `Cahier_des_charges_Suivi_Habitudes.docx` — cahier des charges fondé sur la version actuelle
@@ -83,6 +86,6 @@ Cette capture montre une version antérieure du formulaire de modification.
 
 ### Tests Flutter
 
-La capture suivante montre une exécution de `flutter test`.
+La capture suivante montre une ancienne exécution de `flutter test`. La version 1.0.1 comporte 15 tests.
 
 <a href="docs/captures/tests.jpg"><img src="docs/captures/tests.jpg" alt="Résultat des tests Flutter" width="560"></a>
