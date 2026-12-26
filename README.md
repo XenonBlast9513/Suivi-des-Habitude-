@@ -61,7 +61,7 @@ L’APK est généré dans `build/app/outputs/flutter-apk/app-release.apk`.
 
 ## Captures d’écran
 
-Captures fournies depuis l’application Android. Certains écrans de gestion ont évolué depuis ces captures.
+Captures fournies depuis l’application Android. Le calendrier et les progrès montrent un exemple avec une habitude renseignée.
 
 | Accueil, thème clair | Accueil, thème sombre |
 | --- | --- |
@@ -69,15 +69,17 @@ Captures fournies depuis l’application Android. Certains écrans de gestion on
 
 | Menu des options | Liste des habitudes |
 | --- | --- |
-| <a href="docs/captures/menu-options.jpg"><img src="docs/captures/menu-options.jpg" alt="Menu des options" width="220"></a> | <a href="docs/captures/habitudes.jpg"><img src="docs/captures/habitudes.jpg" alt="Liste des habitudes" width="220"></a> |
-
-| Formulaire de création | Modification d’une habitude |
-| --- | --- |
-| <a href="docs/captures/ajout-habitude.jpg"><img src="docs/captures/ajout-habitude.jpg" alt="Formulaire de création" width="220"></a> | <a href="docs/captures/modification.jpg"><img src="docs/captures/modification.jpg" alt="Modification d’une habitude" width="220"></a> |
+| <a href="docs/captures/menu-options.jpg"><img src="docs/captures/menu-options.jpg" alt="Menu des options" width="220"></a> | <a href="docs/captures/habitudes-avec-creation.jpg"><img src="docs/captures/habitudes-avec-creation.jpg" alt="Formulaire et liste des habitudes" width="220"></a> |
 
 | Calendrier | Progrès |
 | --- | --- |
-| <a href="docs/captures/calendrier.jpg"><img src="docs/captures/calendrier.jpg" alt="Calendrier" width="220"></a> | <a href="docs/captures/progres.jpg"><img src="docs/captures/progres.jpg" alt="Statistiques de progrès" width="220"></a> |
+| <a href="docs/captures/calendrier-avec-historique.jpg"><img src="docs/captures/calendrier-avec-historique.jpg" alt="Calendrier avec jours cochés" width="220"></a> | <a href="docs/captures/progres-avec-objectif.jpg"><img src="docs/captures/progres-avec-objectif.jpg" alt="Progression hebdomadaire à 50 %" width="220"></a> |
+
+### Modification d’une habitude
+
+Cette capture montre une version antérieure du formulaire de modification.
+
+<a href="docs/captures/modification.jpg"><img src="docs/captures/modification.jpg" alt="Ancien formulaire de modification" width="220"></a>
 
 ### Tests Flutter
 
